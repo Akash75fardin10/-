@@ -1,0 +1,6 @@
+{
+  "name": "VoltBazar",
+  "description": "Bilingual (BN/EN) electronics storefront featuring authentic laptops, smartphones, audio gear, smartwatches, variant selection modal, and cash-on-delivery checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

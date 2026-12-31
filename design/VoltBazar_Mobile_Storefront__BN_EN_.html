@@ -1,0 +1,694 @@
+<!DOCTYPE html><html lang="bn"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ভোল্টবাজার মোবাইল | VoltBazar Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6bd3b0cdad4790a0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97707',
+        'success': '#0D6E4F',
+        'warning': '#B56100',
+        'light-primary': '#00543B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D6E4F',
+        'light-on-primary-container': '#99EDC6',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#79332F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#964A45',
+        'light-on-tertiary-container': '#FFD1CD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#191C1D',
+        'light-surface': '#F8F9FA',
+        'light-surface-dim': '#D9DADB',
+        'light-surface-bright': '#F8F9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F5',
+        'light-surface-container': '#EDEEEF',
+        'light-surface-container-high': '#E7E8E9',
+        'light-surface-container-highest': '#E1E3E4',
+        'light-on-surface': '#191C1D',
+        'light-surface-variant': '#DAE5DD',
+        'light-on-surface-variant': '#3F4943',
+        'light-outline': '#6F7A73',
+        'light-outline-variant': '#BEC9C1',
+        'light-inverse-surface': '#2E3132',
+        'light-inverse-on-surface': '#F0F1F2',
+        'light-inverse-primary': '#83D7B1',
+        'dark-primary': '#83D7B1',
+        'dark-on-primary': '#003826',
+        'dark-primary-container': '#0D6E4F',
+        'dark-on-primary-container': '#99EDC6',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB3AD',
+        'dark-on-tertiary': '#591B19',
+        'dark-tertiary-container': '#964A45',
+        'dark-on-tertiary-container': '#FFD1CD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111415',
+        'dark-on-background': '#E1E3E4',
+        'dark-surface': '#111415',
+        'dark-surface-dim': '#111415',
+        'dark-surface-bright': '#373A3B',
+        'dark-surface-container-lowest': '#0C0F10',
+        'dark-surface-container-low': '#191C1D',
+        'dark-surface-container': '#1D2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#323536',
+        'dark-on-surface': '#E1E3E4',
+        'dark-surface-variant': '#3F4943',
+        'dark-on-surface-variant': '#BEC9C1',
+        'dark-outline': '#88938C',
+        'dark-outline-variant': '#3F4943',
+        'dark-inverse-surface': '#E1E3E4',
+        'dark-inverse-on-surface': '#2E3132',
+        'dark-inverse-primary': '#076C4D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Noto Sans Bengali"', 'sans-serif'],
+        'label': ['"Noto Sans Bengali"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-[480px] mx-auto bg-light-surface">
+
+    <!-- Mobile Sticky Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <a href="#top" class="flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">bolt</span>
+          </span>
+          <span id="m-brand-name" class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">ভোল্টবাজার</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Language Toggle -->
+          <div class="inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-low p-gutter-xs">
+            <button id="m-lang-bn" type="button" onclick="setLanguage(&#39;bn&#39;)" class="px-gutter-sm py-gutter-xs rounded-full font-body text-label-sm bg-light-primary text-light-on-primary">বাংলা</button>
+            <button id="m-lang-en" type="button" onclick="setLanguage(&#39;en&#39;)" class="px-gutter-sm py-gutter-xs rounded-full font-body text-label-sm text-light-on-surface-variant">EN</button>
+          </div>
+
+          <!-- Cart Trigger -->
+          <button type="button" onclick="openCartDrawer()" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Open Cart" class="relative w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest inline-flex items-center justify-center text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px] text-light-primary">shopping_cart</span>
+            <span id="m-cart-badge" class="absolute -top-1 -right-1 min-w-5 h-5 px-gutter-xs rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm inline-flex items-center justify-center tabular-nums">1</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Searchbar -->
+      <form id="m-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center rounded border border-light-outline-variant bg-light-surface overflow-hidden focus-within:border-light-primary">
+        <input id="m-search-input" type="search" aria-label="Search products" placeholder="ল্যাপটপ, ফোন, অডিও খুঁজুন..." class="w-full border-0 bg-transparent px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+        <button type="submit" aria-label="Search" class="px-gutter-md py-gutter-sm bg-light-primary text-light-on-primary">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </button>
+      </form>
+    </header>
+
+    <main id="top" class="flex-1 px-gutter-lg py-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Mobile Hero Card -->
+      <section class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden flex flex-col">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsVpOcDAyFY8IZjr5uUKHwO6YWSb5r5YheYlbvfSqbrzEtK80d8AikdLkVANv0x-8gODsWLh-yI0yHuLxHyvjL-2PEpIcizQTDXtbGzd0FOA1Rnj9rZgd66uyBPPHZlQhjaIfv-R4fk3uBrF9bc0m8I-MrPY_qJHSKzInOvnPsoqoCdEr66S-DPpSss9U3lt__LzWqPB4ClFVvWLoP33EdAl3E8rGCy-TtkRGFVgk90Ahz1tS2n9Y9JkfZq3A" alt="Flagship Electronics" class="w-full h-44 object-cover bg-light-surface-container-low" data-stitch-original-src="1289d85499823b98===../../images/hero_flagship_tech.jpg">
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+          <span id="m-hero-eyebrow" class="self-start px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-primary font-body text-label-sm">অফিশিয়াল ওয়ারেন্টি ও ০% ইএমআই</span>
+          <h1 id="m-hero-title" class="font-headline text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">
+            আসল প্রযুক্তির সেরা সংগ্রহ
+          </h1>
+          <p id="m-hero-sub" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            ক্যাশ অন ডেলিভারি ও দ্রুত হোম ডেলিভারিসহ ল্যাপটপ, স্মার্টফোন ও গ্যাজেট।
+          </p>
+        </div>
+      </section>
+
+      <!-- Trust Strip -->
+      <section class="grid grid-cols-2 gap-gutter-sm">
+        <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0">verified_user</span>
+          <span id="m-trust-1" class="font-body text-label-md text-light-on-surface">১০০% আসল পণ্য</span>
+        </div>
+        <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-light-primary shrink-0">local_shipping</span>
+          <span id="m-trust-2" class="font-body text-label-md text-light-on-surface">ক্যাশ অন ডেলিভারি</span>
+        </div>
+      </section>
+
+      <!-- Scrollable Category Chips + Filter Row -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="m-cat-heading" class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">ক্যাটাগরি ও পণ্য</h2>
+          <span id="m-results-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">6টি পণ্য</span>
+        </div>
+
+        <div id="m-category-chips" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar pb-gutter-xs" role="tablist"></div>
+
+        <!-- Compact Filter Bar -->
+        <div class="flex items-center gap-gutter-sm">
+          <select id="m-price-filter" onchange="applyMobileFilters()" aria-label="Filter by price" class="flex-1 rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-0">
+            <option value="all">যেকোনো মূল্য</option>
+            <option value="under-35k">৳৩৫,০০০ এর নিচে</option>
+            <option value="above-35k">৳৩৫,০০০+</option>
+          </select>
+          <select id="m-sort-filter" onchange="applyMobileFilters()" aria-label="Sort products" class="flex-1 rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-0">
+            <option value="featured">জনপ্রিয়</option>
+            <option value="asc">কম থেকে বেশি দাম</option>
+            <option value="desc">বেশি থেকে কম দাম</option>
+          </select>
+        </div>
+
+        <!-- Product List (2-column mobile grid) -->
+        <div id="m-product-grid" class="grid grid-cols-2 gap-gutter-md items-stretch"></div>
+
+        <!-- Empty State -->
+        <div id="m-empty-state" hidden class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[32px] text-light-on-surface-variant">search_off</span>
+          <p id="m-empty-text" class="font-body text-body-md text-light-on-surface-variant">কোনো পণ্য পাওয়া যায়নি</p>
+          <button type="button" onclick="resetMobileFilters()" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-body text-label-md">
+            <span id="m-reset-btn">রিসেট করুন</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-lg text-center">
+      <p id="m-footer-text" class="font-body text-body-sm text-light-on-surface-variant">© ২০২৬ ভোল্টবাজার · হেল্পলাইন: +880 1700-000000</p>
+    </footer>
+  </div>
+
+  <!-- Mobile Product Detail Bottom Sheet -->
+  <div id="m-product-modal" hidden class="fixed inset-0 z-50 flex items-end justify-center bg-light-inverse-surface/60">
+    <div class="w-full max-w-[480px] rounded-t-xl bg-light-surface-container-lowest border-t border-light-outline-variant max-h-[88vh] flex flex-col">
+      <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center justify-between">
+        <span id="m-modal-brand" class="font-mono text-mono-sm text-light-on-surface-variant">BRAND</span>
+        <button type="button" onclick="closeProductModal()" aria-label="Close details" class="w-8 h-8 rounded border border-light-outline-variant inline-flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-[18px]">close</span>
+        </button>
+      </div>
+      <div class="p-gutter-lg overflow-y-auto flex flex-col gap-gutter-md">
+        <div class="rounded bg-light-surface-container-low p-gutter-md flex items-center justify-center">
+          <img id="m-modal-img" src alt class="h-44 object-contain">
+        </div>
+        <h3 id="m-modal-title" class="font-headline text-headline-md text-light-on-surface"></h3>
+        <div class="flex items-baseline gap-gutter-md">
+          <span id="m-modal-price" class="font-mono text-headline-sm text-light-primary tabular-nums"></span>
+          <span id="m-modal-old-price" class="font-mono text-body-sm text-light-on-surface-variant line-through tabular-nums"></span>
+        </div>
+        <p id="m-modal-desc" class="font-body text-body-md text-light-on-surface-variant"></p>
+        <ul id="m-modal-specs" class="rounded border border-light-outline-variant bg-light-surface p-gutter-md flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-surface-variant"></ul>
+        <button id="m-modal-add-btn" type="button" class="w-full py-gutter-md rounded bg-light-primary text-light-on-primary font-body text-label-lg">
+          কার্টে যোগ করুন
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Full-Screen Cart & Order Drawer -->
+  <div id="m-cart-drawer" hidden class="fixed inset-0 z-50 flex justify-center bg-light-inverse-surface/60">
+    <div class="w-full max-w-[480px] bg-light-surface-container-lowest h-full flex flex-col">
+      <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center justify-between">
+        <h2 id="m-drawer-title" class="font-headline text-headline-sm text-light-on-surface">শপিং কার্ট ও অর্ডার</h2>
+        <button type="button" onclick="closeCartDrawer()" aria-label="Close cart" class="w-8 h-8 rounded border border-light-outline-variant inline-flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-[18px]">close</span>
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-gutter-lg flex flex-col gap-gutter-lg">
+        <div id="m-cart-items" class="flex flex-col gap-gutter-sm"></div>
+        <p id="m-cart-empty" hidden class="py-section text-center font-body text-body-md text-light-on-surface-variant">আপনার কার্টটি খালি।</p>
+
+        <form id="m-checkout-form" onsubmit="submitMobileOrder(event)" class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-md">
+          <h3 id="m-checkout-title" class="font-headline text-headline-sm text-light-on-surface">অনলাইন অর্ডার তথ্য</h3>
+          <input id="m-cust-name" type="text" required placeholder="আপনার নাম *" class="rounded border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          <input id="m-cust-phone" type="tel" required placeholder="মোবাইল নম্বর (017XXXXXXXX) *" class="rounded border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-mono text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          <textarea id="m-cust-address" rows="2" required placeholder="ডেলিভারি ঠিকানা *" class="rounded border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0"></textarea>
+
+          <div class="rounded border border-light-outline-variant bg-light-surface p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-body text-body-sm text-light-on-surface-variant">
+              <span id="m-sub-lbl">সাবটোটাল</span>
+              <span id="m-sub-val" class="font-mono tabular-nums">৳0</span>
+            </div>
+            <div class="flex justify-between font-body text-body-sm text-light-on-surface-variant">
+              <span id="m-del-lbl">ডেলিভারি চার্জ</span>
+              <span class="font-mono tabular-nums">৳60</span>
+            </div>
+            <div class="border-t border-light-outline-variant pt-gutter-xs flex justify-between font-headline text-headline-sm text-light-on-surface">
+              <span id="m-tot-lbl">সর্বমোট</span>
+              <span id="m-tot-val" class="font-mono text-light-primary tabular-nums">৳0</span>
+            </div>
+          </div>
+
+          <button id="m-confirm-btn" type="submit" class="w-full py-gutter-md rounded bg-light-primary text-light-on-primary font-body text-label-lg">
+            অর্ডার নিশ্চিত করুন
+          </button>
+        </form>
+
+        <div id="m-order-success" hidden class="rounded-md border border-light-primary bg-light-surface-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-[40px] text-light-primary">check_circle</span>
+          <h3 id="m-success-title" class="font-headline text-headline-md text-light-on-surface">অর্ডার সফল হয়েছে!</h3>
+          <p id="m-success-msg" class="font-body text-body-md text-light-on-surface-variant"></p>
+          <button type="button" onclick="closeCartDrawer()" class="px-gutter-xl py-gutter-sm rounded bg-light-primary text-light-on-primary font-body text-label-lg">
+            <span id="m-done-btn">ঠিক আছে</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="dab7d088a2a81bc7===../../images/prod_laptop_pro.jpg|||fa66f2f2df832013===../../images/prod_smartphone_x.jpg|||6fd3ae20d40aa579===../../images/prod_headphones_anc.jpg|||2062fc676c4beae8===../../images/prod_smartwatch_fit.jpg|||339daf40ca6432fa===../../images/prod_keyboard_mech.jpg|||6fd3ae20d40aa579===../../images/prod_headphones_anc.jpg">
+    const PRODUCTS = [
+      {
+        id: 1, category: 'laptops', brand: 'Apple', price: 118500, oldPrice: 125000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAuB5qZB3CjWnvPUHEI9gcxww_U4pdX4VouWlTn3LouIeh6Q6I4H12UtdYBH1B4eC2OMBzCdowE562F88w-nju34C3_as91H8yplk0eBFcenk-ut4WLHP3C0Tivbg1HkiYpqpctKC3m84vIX2uGJ1118bCNVkwVffAJQT_k-5ZYg9KqTrG88kIRDqYjKlZ84AzaNMFqVmuImsbzNgKPvWYy4UHy8ONG83S_REI-klZbHDBdotqbz5SZfng',
+        bn: { name: 'ম্যাকবুক এয়ার M3', spec: '৮জিবি · ২৫৬জিবি', desc: 'সুপার-স্লিম অ্যালুমিনিয়াম বডি ও ১৮ ঘণ্টা ব্যাটারি লাইফ।', specs: ['Apple M3 8-Core CPU', '8GB RAM, 256GB SSD', '১ বছর অফিশিয়াল ওয়ারেন্টি'] },
+        en: { name: 'MacBook Air M3', spec: '8GB · 256GB SSD', desc: 'Ultra-thin aluminum chassis with 18-hour battery life.', specs: ['Apple M3 8-Core CPU', '8GB RAM, 256GB SSD', '1 Year Official Warranty'] }
+      },
+      {
+        id: 2, category: 'smartphones', brand: 'Samsung', price: 94900, oldPrice: 102000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrA64_0kMpzXsQLcsteBKwyzO2kOQfbUgAQauq90bdgl3bJ_UzXKffHgnAAm9yomMeMz2qFLuSeaLu8thTL2nIR-MqBS7SikiJ_leO285q-C3Q3w6hiFVxZlYCbXccKXJXnSHLNSpYWaArd5kj1HXU2zUNzXa6jkV0jQiKOMGiEvyxPQW1vNqGhy1pL8o6oIeH63uH7IYB2drRHjUBN-RTtWbFBa-yHjeI3oXYqd6JFRSPx2R6oqLCDtyyK7pg',
+        bn: { name: 'গ্যালাক্সি S24 আল্ট্রা', spec: '১২জিবি · ২০০MP', desc: 'বিল্ট-ইন এস-পেন ও ২০০ মেগাপিক্সেল এআই ক্যামেরা।', specs: ['Snapdragon 8 Gen 3', '200MP Quad Camera', '১ বছর অফিশিয়াল ওয়ারেন্টি'] },
+        en: { name: 'Galaxy S24 Ultra', spec: '12GB · 200MP', desc: 'Built-in S Pen with 200MP AI Nightography camera.', specs: ['Snapdragon 8 Gen 3', '200MP Quad Camera', '1 Year Official Warranty'] }
+      },
+      {
+        id: 3, category: 'audio', brand: 'Sony', price: 34500, oldPrice: 38000, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDuP20XOZTgj-BineBwyrg7Btzm4G4SnaZB8-KtoGzGRnTlizU9nQEnLGP0M37Ma_p0gQVsrmvEfoV-81wPcsYpuBeA-kkGf0gwGLk40P75wfqtyPNslX65KCFGZWGaVqE5dYPgV514ptOWLugnqfYOGmHbuwc4ZwXsmS6lYYGaSHPfsxQZ0JKtJ1MluZ8nYq3PAaI59Z2gdBVgGnt56glF3-ZKMuS4QnNakcavyqt39AVcl9f8RVgsxxGFNiU',
+        bn: { name: 'সনি WH-1000XM5', spec: 'ANC · ৩০ ঘণ্টা', desc: 'সেরা নয়েজ ক্যান্সেলিং ওয়্যারলেস হেডফোন।', specs: ['30mm Precision Driver', '30h ANC Battery', '১ বছর রিপ্লেসমেন্ট ওয়ারেন্টি'] },
+        en: { name: 'Sony WH-1000XM5', spec: 'ANC · 30h Battery', desc: 'Industry-leading noise canceling wireless headphones.', specs: ['30mm Precision Driver', '30h ANC Battery', '1 Year Replacement Warranty'] }
+      },
+      {
+        id: 4, category: 'wearables', brand: 'Garmin', price: 28900, oldPrice: 31500, img: 'https://lh3.googleusercontent.com/aida/ALJJyrANwnNPBW20TgktD13tD3Y__QkJPSltivJNtCVrY2MUcDDf-15fbLFEd0kWl2NEVuc5t7dHIP54JC42pxziuX__My5z3PXQgzj1eDnWEXWszAA6_wN8_aQKqq9KZNOr1A1fZ9z34qkTA0bQf3_6OO02J2Sz9HPjDvg_4UeaB7kQ26yvOOugPxZ8_xWgnxmAVZbvARTIzClJeJBILG_L4AN_laWc6U1bwvtgp4iY_-f_Pmv-ZbGdIyhLDvLfz1g',
+        bn: { name: 'গার্মিন ভেনু ৩ ওয়াচ', spec: 'AMOLED · ১৪ দিন', desc: 'বিল্ট-ইন জিপিএস ও হেলথ ট্র্যাকিং স্মার্টওয়াচ।', specs: ['1.4" AMOLED Display', '5 ATM Waterproof', '১ বছর অফিশিয়াল ওয়ারেন্টি'] },
+        en: { name: 'Garmin Venu 3 Watch', spec: 'AMOLED · 14 Days', desc: 'Fitness smartwatch with built-in GPS & sleep coaching.', specs: ['1.4" AMOLED Display', '5 ATM Waterproof', '1 Year Official Warranty'] }
+      },
+      {
+        id: 5, category: 'accessories', brand: 'Keychron', price: 11800, oldPrice: 13200, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCtBXZwh1ne8L1HFvrHI4LrNhnEWGTEm7Mmnb45i9uHRJqI8ZwkHUmHNWNkpVqup-nvvGhGTHgEKOQ6PT6ZVOCYoCZhoa2AS-38ivLg50B4Ggeb3cc0Y7VeNeBydpy6VUgy--eymDVBRwp5Y_zN15DaRgWbP2UAUKVT6d6xR5kY9ZCMfKedsvkv1jKWZqxdxAbx-k10SahGpB3rgJHGBBPTQggnt5cFYEoKiNVueOto76Vq7liVa03SgbbQZUo',
+        bn: { name: 'কিক্রন K2 প্রো কিবোর্ড', spec: '৭৫% · ওয়্যারলেস', desc: 'হট-সোয়াপেবল মেকানিক্যাল কিবোর্ড।', specs: ['75% Compact Layout', 'Bluetooth 5.1 & USB-C', '৬ মাস অফিশিয়াল ওয়ারেন্টি'] },
+        en: { name: 'Keychron K2 Pro', spec: '75% · Wireless', desc: 'Hot-swappable wireless mechanical keyboard.', specs: ['75% Compact Layout', 'Bluetooth 5.1 & USB-C', '6 Months Official Warranty'] }
+      },
+      {
+        id: 6, category: 'audio', brand: 'Apple', price: 26500, oldPrice: 28900, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDuP20XOZTgj-BineBwyrg7Btzm4G4SnaZB8-KtoGzGRnTlizU9nQEnLGP0M37Ma_p0gQVsrmvEfoV-81wPcsYpuBeA-kkGf0gwGLk40P75wfqtyPNslX65KCFGZWGaVqE5dYPgV514ptOWLugnqfYOGmHbuwc4ZwXsmS6lYYGaSHPfsxQZ0JKtJ1MluZ8nYq3PAaI59Z2gdBVgGnt56glF3-ZKMuS4QnNakcavyqt39AVcl9f8RVgsxxGFNiU',
+        bn: { name: 'এয়ারপডস প্রো ২', spec: 'H2 চিপ · USB-C', desc: 'অ্যাডাপ্টিভ অডিও ও ম্যাগসেফ চার্জিং কেস।', specs: ['Apple H2 Chip', 'IP54 Water Resistant', '১ বছর অফিশিয়াল ওয়ারেন্টি'] },
+        en: { name: 'AirPods Pro 2nd Gen', spec: 'H2 Chip · USB-C', desc: 'Adaptive Audio with MagSafe USB-C charging case.', specs: ['Apple H2 Chip', 'IP54 Water Resistant', '1 Year Official Warranty'] }
+      }
+    ];
+
+    const TEXT = {
+      bn: {
+        brand: 'ভোল্টবাজার',
+        searchPh: 'ল্যাপটপ, ফোন, অডিও খুঁজুন...',
+        eyebrow: 'অফিশিয়াল ওয়ারেন্টি ও ০% ইএমআই',
+        heroTitle: 'আসল প্রযুক্তির সেরা সংগ্রহ',
+        heroSub: 'ক্যাশ অন ডেলিভারি ও দ্রুত হোম ডেলিভারিসহ ল্যাপটপ, স্মার্টফোন ও গ্যাজেট।',
+        trust1: '১০০% আসল পণ্য',
+        trust2: 'ক্যাশ অন ডেলিভারি',
+        catHeading: 'ক্যাটাগরি ও পণ্য',
+        cats: { all: 'সব', laptops: 'ল্যাপটপ', smartphones: 'স্মার্টফোন', audio: 'অডিও', wearables: 'ওয়াচ', accessories: 'এক্সেসরিজ' },
+        priceOpts: ['যেকোনো মূল্য', '৳৩৫,০০০ এর নিচে', '৳৩৫,০০০+'],
+        sortOpts: ['জনপ্রিয়', 'কম থেকে বেশি দাম', 'বেশি থেকে কম দাম'],
+        add: 'কার্টে যোগ',
+        empty: 'কোনো পণ্য পাওয়া যায়নি',
+        reset: 'রিসেট করুন',
+        drawerTitle: 'শপিং কার্ট ও অর্ডার',
+        cartEmpty: 'আপনার কার্টটি খালি।',
+        checkoutTitle: 'অনলাইন অর্ডার তথ্য',
+        phName: 'আপনার নাম *',
+        phPhone: 'মোবাইল নম্বর (017XXXXXXXX) *',
+        phAddr: 'ডেলিভারি ঠিকানা *',
+        sub: 'সাবটোটাল',
+        del: 'ডেলিভারি চার্জ',
+        tot: 'সর্বমোট',
+        confirm: 'অর্ডার নিশ্চিত করুন',
+        successTitle: 'অর্ডার সফল হয়েছে!',
+        done: 'ঠিক আছে',
+        footer: '© ২০২৬ ভোল্টবাজার · হেল্পলাইন: +880 1700-000000',
+        countSuffix: 'টি পণ্য'
+      },
+      en: {
+        brand: 'VoltBazar',
+        searchPh: 'Search laptops, phones, audio...',
+        eyebrow: 'Official Warranty & 0% EMI',
+        heroTitle: 'Precision Tech, Delivered Fast',
+        heroSub: 'Laptops, smartphones, and audio gear with Cash on Delivery nationwide.',
+        trust1: '100% Authentic',
+        trust2: 'Cash on Delivery',
+        catHeading: 'Categories & Gear',
+        cats: { all: 'All', laptops: 'Laptops', smartphones: 'Phones', audio: 'Audio', wearables: 'Watches', accessories: 'Accessories' },
+        priceOpts: ['Any Price', 'Under ৳35,000', 'Above ৳35,000'],
+        sortOpts: ['Featured', 'Price: Low to High', 'Price: High to Low'],
+        add: 'Add to Cart',
+        empty: 'No matching products found',
+        reset: 'Reset',
+        drawerTitle: 'Shopping Cart & Order',
+        cartEmpty: 'Your cart is empty.',
+        checkoutTitle: 'Online Order Details',
+        phName: 'Full Name *',
+        phPhone: 'Mobile Number (017XXXXXXXX) *',
+        phAddr: 'Delivery Address *',
+        sub: 'Subtotal',
+        del: 'Delivery Fee',
+        tot: 'Total',
+        confirm: 'Confirm Order',
+        successTitle: 'Order Confirmed!',
+        done: 'Done',
+        footer: '© 2026 VoltBazar · Helpline: +880 1700-000000',
+        countSuffix: ' items'
+      }
+    };
+
+    let lang = 'bn';
+    let activeCat = 'all';
+    let query = '';
+    let cart = [{ id: 3, qty: 1 }];
+
+    function fmt(n) { return '৳' + n.toLocaleString('en-IN'); }
+
+    function setLanguage(l) {
+      lang = l;
+      document.documentElement.lang = l;
+      const t = TEXT[l];
+      const bnBtn = document.getElementById('m-lang-bn');
+      const enBtn = document.getElementById('m-lang-en');
+      if (l === 'bn') {
+        bnBtn.className = 'px-gutter-sm py-gutter-xs rounded-full font-body text-label-sm bg-light-primary text-light-on-primary';
+        enBtn.className = 'px-gutter-sm py-gutter-xs rounded-full font-body text-label-sm text-light-on-surface-variant';
+      } else {
+        enBtn.className = 'px-gutter-sm py-gutter-xs rounded-full font-body text-label-sm bg-light-primary text-light-on-primary';
+        bnBtn.className = 'px-gutter-sm py-gutter-xs rounded-full font-body text-label-sm text-light-on-surface-variant';
+      }
+
+      document.getElementById('m-brand-name').textContent = t.brand;
+      document.getElementById('m-search-input').placeholder = t.searchPh;
+      document.getElementById('m-hero-eyebrow').textContent = t.eyebrow;
+      document.getElementById('m-hero-title').textContent = t.heroTitle;
+      document.getElementById('m-hero-sub').textContent = t.heroSub;
+      document.getElementById('m-trust-1').textContent = t.trust1;
+      document.getElementById('m-trust-2').textContent = t.trust2;
+      document.getElementById('m-cat-heading').textContent = t.catHeading;
+
+      const pf = document.getElementById('m-price-filter');
+      t.priceOpts.forEach((opt, i) => pf.options[i].text = opt);
+      const sf = document.getElementById('m-sort-filter');
+      t.sortOpts.forEach((opt, i) => sf.options[i].text = opt);
+
+      document.getElementById('m-empty-text').textContent = t.empty;
+      document.getElementById('m-reset-btn').textContent = t.reset;
+      document.getElementById('m-drawer-title').textContent = t.drawerTitle;
+      document.getElementById('m-cart-empty').textContent = t.cartEmpty;
+      document.getElementById('m-checkout-title').textContent = t.checkoutTitle;
+      document.getElementById('m-cust-name').placeholder = t.phName;
+      document.getElementById('m-cust-phone').placeholder = t.phPhone;
+      document.getElementById('m-cust-address').placeholder = t.phAddr;
+      document.getElementById('m-sub-lbl').textContent = t.sub;
+      document.getElementById('m-del-lbl').textContent = t.del;
+      document.getElementById('m-tot-lbl').textContent = t.tot;
+      document.getElementById('m-confirm-btn').textContent = t.confirm;
+      document.getElementById('m-success-title').textContent = t.successTitle;
+      document.getElementById('m-done-btn').textContent = t.done;
+      document.getElementById('m-footer-text').textContent = t.footer;
+
+      renderMobileCats();
+      applyMobileFilters();
+      renderMobileCart();
+    }
+
+    function renderMobileCats() {
+      const cats = TEXT[lang].cats;
+      document.getElementById('m-category-chips').innerHTML = Object.entries(cats).map(([k, v]) => {
+        const active = activeCat === k;
+        const cls = active
+          ? 'shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-md'
+          : 'shrink-0 px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant font-body text-label-md';
+        return `<button type="button" role="tab" aria-selected="${active}" onclick="selectMobileCat('${k}')" class="${cls}">${v}</button>`;
+      }).join('');
+    }
+
+    function selectMobileCat(c) {
+      activeCat = c;
+      renderMobileCats();
+      applyMobileFilters();
+    }
+
+    function resetMobileFilters() {
+      activeCat = 'all';
+      query = '';
+      document.getElementById('m-search-input').value = '';
+      document.getElementById('m-price-filter').value = 'all';
+      document.getElementById('m-sort-filter').value = 'featured';
+      renderMobileCats();
+      applyMobileFilters();
+    }
+
+    function applyMobileFilters() {
+      const pr = document.getElementById('m-price-filter').value;
+      const sort = document.getElementById('m-sort-filter').value;
+      const q = query.trim().toLowerCase();
+
+      let list = PRODUCTS.filter(p => {
+        if (activeCat !== 'all' && p.category !== activeCat) return false;
+        if (pr === 'under-35k' && p.price >= 35000) return false;
+        if (pr === 'above-35k' && p.price < 35000) return false;
+        if (q && !(p.bn.name + ' ' + p.en.name + ' ' + p.brand).toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      if (sort === 'asc') list.sort((a, b) => a.price - b.price);
+      if (sort === 'desc') list.sort((a, b) => b.price - a.price);
+
+      const grid = document.getElementById('m-product-grid');
+      const empty = document.getElementById('m-empty-state');
+      document.getElementById('m-results-count').textContent = `${list.length}${TEXT[lang].countSuffix}`;
+
+      if (list.length === 0) {
+        grid.innerHTML = '';
+        empty.hidden = false;
+        return;
+      }
+      empty.hidden = true;
+
+      grid.innerHTML = list.map(p => {
+        const info = p[lang];
+        return `
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex flex-col justify-between gap-gutter-sm">
+            <div onclick="openProductModal(${p.id})" class="cursor-pointer flex flex-col gap-gutter-sm">
+              <div class="rounded bg-light-surface-container-low aspect-[4/3] p-gutter-xs flex items-center justify-center">
+                <img src="${p.img}" alt="${info.name}" class="w-full h-full object-contain" />
+              </div>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">${p.brand}</span>
+              <h3 class="font-headline text-label-lg text-light-on-surface">${info.name}</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">${info.spec}</p>
+            </div>
+            <div class="flex flex-col gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+              <span class="font-mono text-mono-md text-light-primary tabular-nums">${fmt(p.price)}</span>
+              <button type="button" onclick="addToCart(${p.id})" class="w-full py-gutter-xs px-gutter-sm rounded bg-light-primary text-light-on-primary font-body text-label-md">
+                ${TEXT[lang].add}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openProductModal(id) {
+      const p = PRODUCTS.find(x => x.id === id);
+      if (!p) return;
+      const info = p[lang];
+      document.getElementById('m-modal-brand').textContent = p.brand;
+      document.getElementById('m-modal-img').src = p.img;
+      document.getElementById('m-modal-img').alt = info.name;
+      document.getElementById('m-modal-title').textContent = info.name;
+      document.getElementById('m-modal-price').textContent = fmt(p.price);
+      document.getElementById('m-modal-old-price').textContent = fmt(p.oldPrice);
+      document.getElementById('m-modal-desc').textContent = info.desc;
+      document.getElementById('m-modal-specs').innerHTML = info.specs.map(s => `<li>• ${s}</li>`).join('');
+      const btn = document.getElementById('m-modal-add-btn');
+      btn.textContent = TEXT[lang].add;
+      btn.onclick = () => { addToCart(p.id); closeProductModal(); openCartDrawer(); };
+      document.getElementById('m-product-modal').hidden = false;
+    }
+
+    function closeProductModal() { document.getElementById('m-product-modal').hidden = true; }
+
+    function addToCart(id) {
+      const ex = cart.find(x => x.id === id);
+      if (ex) ex.qty += 1; else cart.push({ id, qty: 1 });
+      renderMobileCart();
+    }
+
+    function updateQty(id, d) {
+      const ex = cart.find(x => x.id === id);
+      if (!ex) return;
+      ex.qty += d;
+      if (ex.qty <= 0) cart = cart.filter(x => x.id !== id);
+      renderMobileCart();
+    }
+
+    function renderMobileCart() {
+      const count = cart.reduce((s, i) => s + i.qty, 0);
+      document.getElementById('m-cart-badge').textContent = count;
+      const list = document.getElementById('m-cart-items');
+      const empty = document.getElementById('m-cart-empty');
+      const form = document.getElementById('m-checkout-form');
+
+      if (cart.length === 0) {
+        list.innerHTML = '';
+        empty.hidden = false;
+        form.hidden = true;
+        return;
+      }
+      empty.hidden = true;
+      form.hidden = false;
+
+      let sub = 0;
+      list.innerHTML = cart.map(item => {
+        const p = PRODUCTS.find(x => x.id === item.id);
+        sub += p.price * item.qty;
+        return `
+          <div class="flex items-center gap-gutter-sm p-gutter-sm rounded border border-light-outline-variant bg-light-surface">
+            <img src="${p.img}" alt="${p[lang].name}" class="w-12 h-12 object-contain rounded bg-light-surface-container-lowest p-gutter-xs" />
+            <div class="flex-1 min-w-0 flex flex-col">
+              <span class="font-body text-label-md text-light-on-surface">${p[lang].name}</span>
+              <span class="font-mono text-mono-sm text-light-primary tabular-nums">${fmt(p.price)}</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="updateQty(${p.id}, -1)" class="w-7 h-7 rounded border border-light-outline-variant bg-light-surface-container-lowest inline-flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">remove</span></button>
+              <span class="w-5 text-center font-mono text-mono-sm tabular-nums">${item.qty}</span>
+              <button type="button" onclick="updateQty(${p.id}, 1)" class="w-7 h-7 rounded border border-light-outline-variant bg-light-surface-container-lowest inline-flex items-center justify-center"><span class="material-symbols-outlined text-[16px]">add</span></button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('m-sub-val').textContent = fmt(sub);
+      document.getElementById('m-tot-val').textContent = fmt(sub + 60);
+    }
+
+    function openCartDrawer() {
+      document.getElementById('m-order-success').hidden = true;
+      renderMobileCart();
+      document.getElementById('m-cart-drawer').hidden = false;
+    }
+
+    function closeCartDrawer() { document.getElementById('m-cart-drawer').hidden = true; }
+
+    function submitMobileOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById('m-cust-name').value.trim();
+      const oid = 'VB-' + Math.floor(100000 + Math.random() * 900000);
+      const tot = document.getElementById('m-tot-val').textContent;
+      document.getElementById('m-cart-items').innerHTML = '';
+      document.getElementById('m-checkout-form').hidden = true;
+      document.getElementById('m-order-success').hidden = false;
+      document.getElementById('m-success-msg').textContent = lang === 'bn'
+        ? `ধন্যবাদ ${name}! অর্ডার ${oid} (${tot}) নিশ্চিত হয়েছে।`
+        : `Thank you ${name}! Order ${oid} (${tot}) confirmed.`;
+      cart = [];
+      document.getElementById('m-cart-badge').textContent = '0';
+    }
+
+    document.getElementById('m-search-form').addEventListener('submit', e => {
+      e.preventDefault();
+      query = document.getElementById('m-search-input').value;
+      applyMobileFilters();
+    });
+    document.getElementById('m-search-input').addEventListener('input', e => {
+      query = e.target.value;
+      applyMobileFilters();
+    });
+
+    setLanguage('bn');
+  </script>
+
+
+</body></html>
